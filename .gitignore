@@ -1,0 +1,9 @@
+# Environment variables / secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+
+# Agent output
+research_output.txt

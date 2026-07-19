@@ -1,0 +1,8 @@
+langchain
+langchain-community
+langchain-nvidia-ai-endpoints
+ddgs
+wikipedia
+pydantic
+langchain-classic
+python-dotenv
